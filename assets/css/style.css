@@ -1,0 +1,146 @@
+/* assets/css/style.css */
+:root {
+    --primary: #2c2c2c;
+    --accent: #8c7a6b;
+    --light: #f8f5f1;
+    --text: #333;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: #faf9f6;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 300;
+    letter-spacing: -0.03em;
+}
+
+.navbar {
+    padding: 1.1rem 0;
+    background-color: rgba(255,255,255,0.98) !important;
+    backdrop-filter: blur(8px);
+}
+
+.navbar-brand {
+    font-size: 1.9rem;
+    letter-spacing: -0.05em;
+    font-weight: 400;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    color: white;
+}
+
+/* Карточки каталога */
+.card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.card-img-top {
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.08);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    font-weight: 400;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 1.25rem;
+}
+
+.card .fs-4 {
+    font-weight: 500;
+    color: var(--primary);
+}
+
+/* Кнопка "В корзину" */
+.btn-dark {
+    background-color: var(--primary);
+    border: none;
+    padding: 0.65rem 1.75rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-dark:hover {
+    background-color: #1a1a1a;
+    transform: translateY(-2px);
+}
+
+/* Поиск */
+#searchInput {
+    max-width: 520px;
+    padding: 14px 24px;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    font-size: 1.05rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+#searchInput:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(140, 122, 107, 0.15);
+    outline: none;
+}
+
+.service-card {
+    transition: all 0.3s ease;
+}
+
+footer {
+    background-color: #1f1f1f;
+    color: white !important;
+}
+
+footer a {
+    color: white !important;
+    transition: color 0.2s;
+}
+
+footer li {
+    color: white !important;
+}
+
+footer a:hover {
+    color: #ccc !important;
+}
+
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 200px;
+    }
+    
+    .hero {
+        height: 65vh;
+    }
+}
