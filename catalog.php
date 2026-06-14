@@ -85,14 +85,11 @@ function filterServices() {
     });
 }
 
-// Обработчики
 document.getElementById('searchInput').addEventListener('input', filterServices);
 
 document.querySelectorAll('#categoryFilters button').forEach(btn => {
     btn.addEventListener('click', function() {
-        // Убираем active у всех
         document.querySelectorAll('#categoryFilters button').forEach(b => b.classList.remove('active'));
-        // Добавляем active текущей
         this.classList.add('active');
         filterServices();
     });
